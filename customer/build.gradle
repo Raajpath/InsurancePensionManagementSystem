@@ -1,0 +1,17 @@
+plugins {
+    id 'application'
+}
+
+application {
+    mainClass = 'com.ipms.customer.Main'
+}
+
+
+
+dependencies {
+    implementation "com.h2database:h2:2.2.224"
+    implementation project(":persistence")
+    implementation project(":insurance")
+    implementation project(":pension")
+    implementation project (":common")
+}

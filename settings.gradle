@@ -1,0 +1,8 @@
+rootProject.name = "InsurancePensionManagementSystem"
+
+include "common"
+include "insurance"
+include "pension"
+include "persistence"
+include "web"
+include "customer"

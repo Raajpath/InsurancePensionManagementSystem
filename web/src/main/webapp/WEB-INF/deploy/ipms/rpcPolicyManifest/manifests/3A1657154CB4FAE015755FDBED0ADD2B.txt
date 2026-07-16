@@ -1,0 +1,2 @@
+serviceClass: com.ipms.web.service.CustomerRpcService
+path: 6DBC54E14F9B88E8DAD3DE39B2917A04.gwt.rpc

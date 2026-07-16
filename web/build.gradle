@@ -1,0 +1,61 @@
+plugins {
+    id 'java-library'
+    id 'war'
+    id 'application'
+}
+
+repositories {
+    mavenCentral()
+}
+
+
+dependencies {
+
+    implementation project(":customer")
+    implementation project(":common")
+    // Source: https://mvnrepository.com/artifact/com.google.gwt/gwt-user
+    implementation 'com.google.gwt:gwt-user:2.10.0'
+    implementation 'com.google.gwt:gwt-servlet:2.10.0'
+    implementation 'com.google.gwt:gwt-dev:2.10.0'
+
+    // Jetty
+
+    implementation 'org.eclipse.jetty:jetty-server:9.4.57.v20241219'
+    implementation 'org.eclipse.jetty:jetty-servlet:9.4.57.v20241219'
+    implementation 'org.eclipse.jetty:jetty-webapp:9.4.57.v20241219'
+
+    implementation "com.h2database:h2:2.2.224"
+}
+
+
+
+
+task gwtCompile(type: JavaExec) {
+    dependsOn classes
+
+    mainClass = "com.google.gwt.dev.Compiler"
+
+    classpath =
+            files("src/main/java") +
+            files(project(":common").file("src/main/java")) +
+                    sourceSets.main.output +
+                    sourceSets.main.runtimeClasspath
+
+    jvmArgs = [
+            "-Xmx1024m",
+            "-Dgwt.persistentunitcache=false"
+    ]
+
+    args = [
+            "-war", "src/main/webapp",
+            "-style", "PRETTY",
+            "com.ipms.web.InsurancePensionManagement"
+    ]
+}
+
+
+application {
+    mainClass = 'com.ipms.web.Main'
+}
+
+

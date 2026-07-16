@@ -1,0 +1,3 @@
+# Module ipms
+# RPC service class, partial path of RPC policy file
+com.ipms.web.service.CustomerRpcService, 6DBC54E14F9B88E8DAD3DE39B2917A04.gwt.rpc

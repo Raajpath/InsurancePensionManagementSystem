@@ -1,0 +1,19 @@
+<web-app>
+
+    <display-name>Insurance Pension Management System</display-name>
+
+    <servlet>
+        <servlet-name>customerService</servlet-name>
+        <servlet-class>com.ipms.web.server.CustomerRpcServiceImpl</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>customerService</servlet-name>
+        <url-pattern>/ipms/customerService</url-pattern>
+    </servlet-mapping>
+
+    <welcome-file-list>
+        <welcome-file>InsurancePensionManagement.html</welcome-file>
+    </welcome-file-list>
+
+</web-app>

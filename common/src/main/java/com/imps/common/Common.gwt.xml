@@ -1,0 +1,4 @@
+<module>
+    <source path="dto"/>
+    <source path="enums"/>
+</module>

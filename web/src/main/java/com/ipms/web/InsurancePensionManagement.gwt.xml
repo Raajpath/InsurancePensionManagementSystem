@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module rename-to="ipms">
+    <inherits name="com.google.gwt.user.User"/>
+    <inherits name="com.imps.common.Common"/>
+    <entry-point class="com.ipms.web.InsurancePensionManagement"/>
+    <source path=""/>
+</module>

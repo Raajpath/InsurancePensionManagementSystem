@@ -1,0 +1,179 @@
+/* General Page */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* Main Panels */
+.gwt-VerticalPanel {
+    margin: auto;
+}
+
+/* Dashboard Title */
+h2 {
+    color: #1f4e79;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Form Container */
+.form-container {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    width: 700px;
+    margin: auto;
+}
+
+/* Labels */
+.gwt-Label {
+    font-weight: 600;
+    color: #444;
+}
+
+/* TextBoxes and ListBoxes */
+.gwt-TextBox,
+.gwt-IntegerBox,
+.gwt-DoubleBox,
+.gwt-ListBox {
+    width: 250px;
+    padding: 8px;
+    border: 1px solid #cfd8dc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.gwt-TextBox:focus,
+.gwt-ListBox:focus {
+    outline: none;
+    border-color: #1976d2;
+    box-shadow: 0 0 5px rgba(25,118,210,0.4);
+}
+
+/* Buttons */
+.gwt-Button {
+    border: none;
+    border-radius: 5px;
+    padding: 10px 18px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Add Customer Button */
+.add-btn {
+    background: #1976d2;
+    color: white;
+}
+
+.add-btn:hover {
+    background: #1565c0;
+}
+
+/* Save Button */
+.save-btn {
+    background: #2e7d32;
+    color: white;
+}
+
+.save-btn:hover {
+    background: #1b5e20;
+}
+
+/* Update Button */
+.update-btn {
+    background: #ff9800;
+    color: white;
+}
+
+.update-btn:hover {
+    background: #ef6c00;
+}
+
+/* Cancel Button */
+.cancel-btn {
+    background: #757575;
+    color: white;
+}
+
+.cancel-btn:hover {
+    background: #616161;
+}
+
+/* Search Buttons */
+.primary-btn {
+    background: #1976d2;
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #125ea3;
+}
+
+.success-btn {
+    background: #2e7d32;
+    color: white;
+}
+
+.success-btn:hover {
+    background: #1b5e20;
+}
+
+/* CellTable */
+.gwt-CellTable {
+    border-collapse: collapse;
+    width: 100%;
+    background: white;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.gwt-CellTable th {
+    background: #1f4e79;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+.gwt-CellTable td {
+    padding: 10px;
+    border-bottom: 1px solid #e0e0e0;
+    text-align: center;
+}
+
+.gwt-CellTable tr:nth-child(even) {
+    background: #f8f8f8;
+}
+
+.gwt-CellTable tr:hover {
+    background: #e3f2fd;
+}
+
+/* Edit Button */
+.edit-btn {
+    background: #ff9800;
+    color: white;
+}
+
+/* Delete Button */
+.delete-btn {
+    background: #d32f2f;
+    color: white;
+}
+
+.delete-btn:hover {
+    background: #b71c1c;
+}
+
+/* Search Panel */
+.search-panel {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+``
